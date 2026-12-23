@@ -1,40 +1,62 @@
-# Environment files and secrets
+# Local environment and secrets
 .env
 .env.*
 !.env.example
+secrets/
+config/private/
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.secret
+*.credentials
 
-# Local runtime data
-data/
+# Personal media and upload/library directories
+media/
+photos/
+videos/
 library/
 libraries/
 uploads/
-backups/
+immich/
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.gif
+*.mp4
+*.mov
+*.mkv
+*.avi
+
+# Local data, databases, backups, and runtime state
+data/
 database/
 postgres/
 redis/
-
-# Local configuration
-config/private/
-secrets/
-
-# Docker Compose local overrides
-compose.override.yaml
-compose.override.yml
-
-# Logs and temporary files
+backups/
+runtime/
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.sql
+*.sql.gz
+*.tar
+*.tar.gz
+*.zip
+*.7z
 *.log
 *.tmp
 *.bak
 
-# Certificates and private keys
-*.key
-*.pem
+# Local Compose overrides
+compose.override.yaml
+compose.override.yml
 
-# IDE files
+# Editor and operating-system files
 .idea/
 .vscode/
-
-# Operating system files
 .DS_Store
 Thumbs.db
-EOF
